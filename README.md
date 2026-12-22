@@ -7,7 +7,8 @@ I'm Python Backend Engineer and Team Lead at TNZEEM. I own the production Django
 ## Code you can read here
 
 - [pos](https://github.com/yousefmfawzy/pos): the public version of a multi-tenant point-of-sale backend that a client uses commercially. One PostgreSQL schema per tenant, JWTs bound to the tenant, and regression tests that run on PostgreSQL. Team project; I built the product, sales, purchasing and returns APIs.
-- [easy-money-backend](https://github.com/yousefmfawzy/easy-money-backend) and [easy-money-frontend](https://github.com/yousefmfawzy/easy-money-frontend): a simulated market for a scout camp, with a FastAPI and SQLAlchemy API and a React and TypeScript client.
+- [littlelemon](https://github.com/yousefmfawzy/littlelemon): a practice project from the Meta Back-End Developer certificate. A restaurant site and a Django REST Framework API with table bookings, carts and orders, permissions for three roles, and tests for prices, permissions and wrong input.
+- [blango](https://github.com/yousefmfawzy/blango): a practice project from an Advanced Django course. A small blog with comments that can attach to any model, custom template tags, and tests.
 
 ## Work in private repositories
 
