@@ -7,13 +7,16 @@ I'm Python Backend Engineer and Team Lead at TNZEEM. I own the production Django
 ## Code you can read here
 
 - [pos](https://github.com/yousefmfawzy/pos): the public version of a multi-tenant point-of-sale backend that a client uses commercially. One PostgreSQL schema per tenant, JWTs bound to the tenant, and regression tests that run on PostgreSQL. Team project; I built the product, sales, purchasing and returns APIs.
-- [littlelemon](https://github.com/yousefmfawzy/littlelemon): a practice project from the Meta Back-End Developer certificate. A restaurant site and a Django REST Framework API with table bookings, carts and orders, permissions for three roles, and tests for prices, permissions and wrong input.
-- [blango](https://github.com/yousefmfawzy/blango): a practice project from an Advanced Django course. A small blog with comments that can attach to any model, custom template tags, and tests.
 
 ## Work in private repositories
 
 - **WhatsApp Communication System, TNZEEM.** I built the backend as its sole backend developer: signature-verified Meta webhooks, Celery and Valkey queues, and WebSocket delivery to agents. When broadcasts slowed down inbound messages, I traced it to a shared queue, database contention and receipts arriving out of order. I split the message and receipt queues, made receipt updates atomic in Redis and batched the writes.
 - **21estates, real estate platform.** DRF APIs for its web and mobile apps, documented with OpenAPI, with PostgreSQL query and index tuning. I led its seven-person project team.
+
+## Earlier course work
+
+- [littlelemon](https://github.com/yousefmfawzy/littlelemon): a practice project from the Meta Back-End Developer certificate. A restaurant site and a Django REST Framework API with table bookings, carts and orders, permissions for three roles, and tests for prices, permissions and wrong input.
+- [blango](https://github.com/yousefmfawzy/blango): a practice project from an Advanced Django course. A small blog with comments that can attach to any model, custom template tags, and tests.
 
 ## Stack
 
